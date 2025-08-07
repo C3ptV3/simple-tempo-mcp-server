@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "simple-tempo-mcp-server": {
+      "command": "docker",
+      "args": [
+        "run", 
+        "--rm", 
+        "-i", 
+        "-e", "TEMPO_URL=http://host.docker.internal:3200",
+        "simple-tempo-mcp-server:latest"
+      ],
+      "disabled": false,
+      "autoApprove": ["tempo_query", "tempo_trace_detail"]
+    }
+  }
+}
